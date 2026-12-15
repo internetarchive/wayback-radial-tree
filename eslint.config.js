@@ -7,11 +7,6 @@ module.exports = [
     languageOptions: {
       ecmaVersion: 2019,
       sourceType: "module",
-      parserOptions: {
-        ecmaFeatures: {
-          jsx: true
-        }
-      },
       globals: {
         ...globals.browser,
         ...globals.node

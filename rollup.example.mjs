@@ -44,7 +44,6 @@ export default [
           'd3-selection': 'd3',
           'd3-shape': 'd3',
           'd3-hierarchy': 'd3',
-          'd3-scale': 'd3',
           'd3-scale-chromatic': 'd3',
           'd3-transition': 'd3',
         },
